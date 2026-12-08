@@ -1,41 +1,47 @@
 # Emmanuel Kemboi | Data Analytics Career Portfolio
 
-Welcome to my data analytics career portfolio. This repository brings together my CV, technical and behavioural interview preparation, and mock-interview reflection.
+Welcome to my data analytics career portfolio. This repository brings together my updated CV, technical and behavioural interview preparation, and mock-interview reflection.
 
 ## Professional profiles
 
-- **GitHub:** https://github.com/Emmanuelkemboi
-- **LinkedIn:** https://linkedin.com/in/kiprono-emmanuel-506103315
-- **Pinned repositories:** Visit my [GitHub profile](https://github.com/Emmanuelkemboi) to view my pinned capstone and strongest assignment repositories.
-- **LinkedIn capstone post:** [Add the URL of your published agricultural food-security capstone post here](#).
+- **GitHub:** [github.com/Emmanuelkemboi](https://github.com/Emmanuelkemboi)
+- **LinkedIn:** [www.linkedin.com/in/emmanuel-kemboi-915207369](https://www.linkedin.com/in/emmanuel-kemboi-915207369)
+- **LinkedIn capstone post:** [Africa FoodWatch Capstone Summary & Chart](https://www.linkedin.com/posts/PASTE-YOUR-ACTUAL-POST-URL-HERE)
+- **Pinned repositories:**
+  1. [plp-capstone-c-emmanuel-kemboi](https://github.com/Emmanuelkemboi/plp-capstone-c-emmanuel-kemboi) — Africa FoodWatch Agricultural Resilience Capstone
+  2. [plp-da-a7-pesapap-growth-analytics](https://github.com/Emmanuelkemboi/plp-da-a7-pesapap-growth-analytics) — Fintech Growth Analytics & A/B Experimentation (A5)
+  3. [plp-da-a4-student-eda-and-board-report](https://github.com/Emmanuelkemboi/plp-da-a4-student-eda-and-board-report) — Student Performance EDA & Board Report (A4)
 
 ## Featured project
 
-### African Food Security and Agricultural Resilience Analytics
+### African Food Security and Agricultural Resilience Analytics (Africa FoodWatch)
 
-This capstone analyses agricultural crop observations to identify production patterns and screen for areas that may warrant further food-security and agricultural-resilience investigation. The project uses Python, pandas, data cleaning, exploratory analysis, SQL, statistical analysis and visual reporting.
+This capstone analyses agricultural crop observations across sub-Saharan Africa to identify production patterns and rank crop-region priorities for food-security and agricultural-resilience investigation using Python, pandas, SQLite, SQL, statistical testing, and visual reporting.
 
-- Dataset: 217,487 crop-observation records with 16 source columns.
-- Analytical focus: crop production, yield, geography, seasonality and screening priorities.
-- Repository: [Add the exact public capstone repository URL here](#).
+- **Dataset:** 217,487 crop-observation records across 16 source columns (HarvestStat Africa v1.2).
+- **Analytical focus:** Data-quality auditing (32,346 missing values logged), crop production and yield trends, geographic screening priorities (4,590 ranked crop-region pairs), and Spearman correlation analysis.
+- **Repository:** [github.com/Emmanuelkemboi/plp-capstone-c-emmanuel-kemboi](https://github.com/Emmanuelkemboi/plp-capstone-c-emmanuel-kemboi)
 
-The screening results are intended to support prioritisation and further investigation. They are not a direct measure of household food insecurity or a substitute for field assessment.
+*Note: Screening results support prioritisation and further investigation; they are not a direct measure of household food insecurity or a substitute for field assessment.*
 
-## Selected weekly projects
+## Weekly assignments (A1–A5)
 
-| Project | Tools and evidence |
-|---|---|
-| A2 – Rainfall Advisory Analysis | Python, NumPy and pandas; analysed rainfall observations and documented data-quality issues and planting-advisory considerations. |
-| A3 – Duka Sales and Agent Data Cleaning | Python, pandas and Jupyter; cleaned 612 agent transactions to 600 rows, handled 22 missing amounts and 12 duplicate transaction IDs, and produced analysis-ready exports. |
-| A4 – Student EDA and Board Report | Python, pandas, exploratory data analysis and visual storytelling; project repository and final outputs to be linked after publication. |
-| A1 and A5 | Add the final repository links and verified project outcomes here. |
+| Assignment | Tools and key deliverables | Repository |
+|---|---|---|
+| **A1 – Initial Python & Data Inspection** | Python, pandas, Jupyter Notebook; inspected tabular datasets, verified data types, computed summary statistics, and audited missing-value patterns. | [View A1 Repo](https://github.com/Emmanuelkemboi/PASTE-EXACT-A1-REPO-NAME) |
+| **A2 – Rainfall Advisory Analysis** | Python, NumPy, pandas; analysed multi-station rainfall observations and documented data-quality limitations to guide cautious planting advisories. | [View A2 Repo](https://github.com/Emmanuelkemboi/PASTE-EXACT-A2-REPO-NAME) |
+| **A3 – Duka Sales and Agent Data Cleaning** | Python, pandas, Jupyter Notebook; cleaned 612 agent transactions to 600 analysis-ready rows, resolved 22 missing amounts and 12 duplicate IDs, and flagged outliers. | [plp-da-a3-duka-sales-and-agent-cleanup](https://github.com/Emmanuelkemboi/plp-da-a3-duka-sales-and-agent-cleanup) |
+| **A4 – Student EDA and Board Report** | Python, pandas, Matplotlib, Seaborn; executed univariate, bivariate, and multivariate EDA across 1,200 student records and authored a board-level report. | [plp-da-a4-student-eda-and-board-report](https://github.com/Emmanuelkemboi/plp-da-a4-student-eda-and-board-report) |
+| **A5 – PesaPap Growth Analytics & A/B Testing** | SQL, Python, pandas, SciPy; built an executive KPI scorecard, RFM customer segments, cohort retention tables, a chi-square A/B test evaluation, and a growth memo. | [plp-da-a7-pesapap-growth-analytics](https://github.com/Emmanuelkemboi/plp-da-a7-pesapap-growth-analytics) |
 
 ## Repository contents
 
-- `cv/Emmanuel_Kemboi_CV.pdf` – updated CV with a Data Analytics Projects section.
-- `interview_prep.md` – five technical answers and two STAR-story preparation drafts.
-- `mock_interview_reflection.md` – reflection template to complete after the 20-minute mock interview.
+- `cv/Emmanuel_Kemboi_CV.pdf` — Updated CV featuring a quantified Data Analytics Projects section.
+- `interview_prep.md` — Concise answers to five technical questions and two STAR-method behavioural stories.
+- `mock_interview_reflection.md` — Completed reflection and two-week practice plan from my mock interview with Data Mentor William Lagat.
 
 ## Contact
 
-Email: emmauelkemboilagat@gmail.com
+- **Email:** emmauelkemboilagat@gmail.com
+- **GitHub:** [github.com/Emmanuelkemboi](https://github.com/Emmanuelkemboi)
+- **LinkedIn:** [www.linkedin.com/in/emmanuel-kemboi-915207369](https://www.linkedin.com/in/emmanuel-kemboi-915207369)
